@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.vscode/
+*.log
+.DS_Store
+nova_scotia_downloads/*
+!nova_scotia_downloads/.gitkeep
+pennsylvania_downloads/*
+!pennsylvania_downloads/.gitkeep
